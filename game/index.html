@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble's Great Getaway</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1a08;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  canvas {
+    display: block;
+    width: min(96vw, 960px);
+    height: auto;
+    border: 4px solid #5a3a1e;
+    border-radius: 8px;
+    background: #f7c873;
+  }
+  #help {
+    color: #f7e8c8;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+  }
+  #result { display: none; }
+</style>
+</head>
+<body>
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="help">Arrows / WASD — switch lanes &nbsp;·&nbsp; SPACE — jump &nbsp;·&nbsp; HOLD DOWN in a haystack — hide &nbsp;·&nbsp; ENTER — start &nbsp;·&nbsp; R — run again</div>
+  <div id="result"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
